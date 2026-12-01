@@ -4149,3 +4149,14 @@ https://cloud.google.com/access-context-manager/docs/audit-logging
 https://github.com/vari-sh/RedTeamGrimoire/tree/668e0357072546065729ad623f8c02f7be21bb08/Doppelganger
 https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks#impossible-travel
 https://www.elastic.co/guide/en/security/current/linux-restricted-shell-breakout-via-linux-binary-s.html
+https://research.splunk.com/endpoint/76406a0f-f5e0-4167-8e1f-337fdc0f1b0c/
+https://www.virustotal.com/gui/search/behaviour_network%253A*.miningocean.org/files
+https://www.binarly.io/blog/design-issues-of-modern-edrs-bypassing-etw-based-solutions
+https://microsoft.github.io/Threat-Matrix-for-Kubernetes/techniques/Privileged%20container/
+https://www.hexacorn.com/blog/2023/06/07/this-lolbin-doesnt-exist/
+https://learn.microsoft.com/en-us/windows/win32/shell/app-registration
+https://wazuh.com/blog/how-to-detect-meshagent-with-wazuh/
+https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/
+https://web.archive.org/web/20220830134315/https://content.fireeye.com/apt-41/rpt-apt41/
+https://www.anyviewer.com/help/remote-technical-support.html
+https://www.youtube.com/watch?v=52tAmVLg1KM&t=2070s
